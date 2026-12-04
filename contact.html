@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Inganzo Interior Group</title>
+  <meta name="description" content="Start a project with Inganzo Interior Group — book a consultation, ask a question or visit our Kigali, Rwanda studio. We reply within two working days.">
+  <meta property="og:title" content="Contact — Inganzo Interior Group">
+  <meta property="og:description" content="Start a project with Inganzo Interior Group — book a consultation or visit our Kigali, Rwanda studio.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://uiuxlabz.github.io/interior-design-html-template/contact.html">
+  <meta property="og:image" content="assets/img/interior-design-html-template.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/img/logo.png">
+  <link rel="apple-touch-icon" href="assets/img/logo.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js" defer></script>
+
+  <style>
+    /* Logo Sizing */
+    .brand__logo {
+      height: 75px;
+      width: auto;
+      display: block;
+    }
+
+    /* --- PAGE HERO LAYOUT (REDUCED HEIGHT & ANIMATED) --- */
+    .page-hero {
+      position: relative;
+      overflow: hidden;
+      /* Reduced min-height to make it more compact */
+      min-height: 380px; 
+      display: flex;
+      align-items: center;
+      padding: 30px 0;
+    }
+
+    .page-hero__inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+      width: 100%;
+    }
+
+    .page-hero__text {
+      max-width: 600px;
+      /* Entrance animation for text */
+      animation: slideUpFade 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .page-hero__image-wrapper {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+      /* Entrance animation for image wrapper */
+      animation: slideUpFade 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .page-hero__image-wrapper img {
+      width: 100%;
+      /* Max height ensures it fits the newly reduced box */
+      max-height: 320px; 
+      object-fit: contain;
+      /* Filter turns image white + adds a subtle professional glow */
+      filter: brightness(0) invert(1) drop-shadow(0 0 25px rgba(255,255,255,0.15));
+      /* Continuous floating animation */
+      animation: floatImage 4s ease-in-out infinite;
+    }
+
+    /* --- ANIMATION KEYFRAMES --- */
+    
+    /* Float the image up and down smoothly */
+    @keyframes floatImage {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-12px); }
+      100% { transform: translateY(0px); }
+    }
+
+    /* Slide up and fade in on page load */
+    @keyframes slideUpFade {
+      0% {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Make it stack cleanly on mobile screens */
+    @media (max-width: 900px) {
+      .page-hero {
+        padding: 50px 0;
+        min-height: auto;
+      }
+      .page-hero__inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 20px;
+      }
+      .page-hero__text {
+        margin: 0 auto;
+      }
+      .page-hero__image-wrapper {
+        margin-top: 10px;
+      }
+      .page-hero__image-wrapper img {
+        max-height: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a href="index.html" class="brand" aria-label="Inganzo Interior Group home">
+        <img src="assets/img/logo.png" alt="Inganzo Interior Group" class="brand__logo">
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="site-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="blog.html" class="nav-link">Journal</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="contact.html" class="btn btn--solid nav-cta">Start a Project</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===================== Page Hero ===================== -->
+    <section class="page-hero">
+      <div class="page-hero__bg" aria-hidden="true">
+        <img src="assets/img/carousel-1.jpg" alt="" loading="lazy">
+      </div>
+      
+      <div class="container page-hero__inner">
+        <!-- LEFT COLUMN: Text -->
+        <div class="page-hero__text">
+          <p class="breadcrumb"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <span>Contact</span></p>
+          <h1 class="page-hero__title reveal">Let's start a conversation.</h1>
+          <p class="page-hero__lead reveal" style="--reveal-delay:.1s">Tell us about your project — a room, a home or an entire building. We reply to every enquiry within two working days.</p>
+        </div>
+
+        <!-- RIGHT COLUMN: The Man with Phones Image -->
+        <div class="page-hero__image-wrapper">
+          <!-- REPLACE THE SRC BELOW WITH YOUR ACTUAL IMAGE PATH -->
+          <img src="assets/img/man-phone-white.png" alt="Man making a call with old phones">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Contact ===================== -->
+    <section class="section">
+      <div class="container contact-grid">
+        <!-- Info -->
+        <div class="reveal">
+          <div class="section-head">
+            <span class="eyebrow">Get in Touch</span>
+            <h2 class="section-head__title">Visit, call or write</h2>
+            <p class="section-head__lead">Prefer to talk it through? Drop by the studio, give us a call, or send a note below and we will get straight back to you.</p>
+          </div>
+          <div class="contact-info__list">
+            <div class="contact-info__item">
+              <div class="contact-info__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              </div>
+              <div>
+                <h3 class="contact-info__label">Visit the Studio</h3>
+                <p class="contact-info__value">Kicukiro<br>Kigali, Rwanda</p>
+              </div>
+            </div>
+            <div class="contact-info__item">
+              <div class="contact-info__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5c0 8.3 6.7 15 15 15l1-3.5-4-1.5-1.7 1.6A11.6 11.6 0 0 1 8 9.7L9.6 8 8 4z"/></svg>
+              </div>
+              <div>
+                <h3 class="contact-info__label">Call Us</h3>
+                <p class="contact-info__value"><a href="tel:+250788668595">+250 788 668 595</a><br>Mon – Fri · 9:00 – 18:00</p>
+              </div>
+            </div>
+            <div class="contact-info__item">
+              <div class="contact-info__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              </div>
+              <div>
+                <h3 class="contact-info__label">Email Us</h3>
+                <p class="contact-info__value"><a href="mailto:kanydedieu@gmail.com">kanydedieu@gmail.com</a><br>Replies within 2 working days</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="reveal" style="--reveal-delay:.1s">
+          <form class="form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="name">Full Name</label>
+                <input class="form-control" id="name" name="name" type="text" placeholder="Jane Doe" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Email</label>
+                <input class="form-control" id="email" name="email" type="email" placeholder="jane@example.com" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="phone">Phone (optional)</label>
+                <input class="form-control" id="phone" name="phone" type="tel" placeholder="+250 7XX XXX XXX">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="project-type">Project Type</label>
+                <select class="form-control" id="project-type" name="project-type">
+                  <option value="residential">Residential</option>
+                  <option value="commercial">Commercial &amp; Workspace</option>
+                  <option value="hospitality">Hospitality</option>
+                  <option value="renovation">Renovation &amp; Remodel</option>
+                  <option value="other">Something else</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="budget">Budget Range (optional)</label>
+              <select class="form-control" id="budget" name="budget">
+                <option value="">Select a range…</option>
+                <option value="under-5m">Under RWF 5M</option>
+                <option value="5-15m">RWF 5M – RWF 15M</option>
+                <option value="15-50m">RWF 15M – RWF 50M</option>
+                <option value="50m-plus">RWF 50M+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="message">Tell us about your project</label>
+              <textarea class="form-control" id="message" name="message" placeholder="A few lines about the space, the timeline and what you'd love to achieve…" required></textarea>
+            </div>
+            <div class="form-ok" role="status" aria-live="polite"></div>
+            <div class="form-err" role="alert" aria-live="assertive"></div>
+            <button type="submit" class="btn btn--solid">
+              Send Message
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Next Steps ===================== -->
+    <section class="section section-dark">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow eyebrow--center" style="color:var(--clr-brass-pale)">What Happens Next</span>
+          <h2 class="section-head__title">A clear path from first hello to first sketch</h2>
+        </div>
+        <div class="process">
+          <div class="process__step reveal">
+            <h3 class="process__step-title">We Listen</h3>
+            <p class="process__step-text">A relaxed discovery call about your space, timeline and ambitions — no jargon, no pressure.</p>
+          </div>
+          <div class="process__step reveal" style="--reveal-delay:.08s">
+            <h3 class="process__step-title">We Propose</h3>
+            <p class="process__step-text">You receive a clear scope and fee proposal within a few days, tailored to your project size.</p>
+          </div>
+          <div class="process__step reveal" style="--reveal-delay:.16s">
+            <h3 class="process__step-title">We Begin</h3>
+            <p class="process__step-text">On your sign-off, we visit the site, take measurements and start the design phase properly.</p>
+          </div>
+          <div class="process__step reveal" style="--reveal-delay:.24s">
+            <h3 class="process__step-title">We Design</h3>
+            <p class="process__step-text">Concepts, palettes and plans — refined together until the space feels unmistakably yours.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand" aria-label="Inganzo Interior Group home">
+            <img src="assets/img/logo.png" alt="Inganzo Interior Group" class="brand__logo">
+          </a>
+          <p>A sophisticated interior design and decoration studio in Kigali, Rwanda, crafting refined spaces for living, working and gathering.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Inganzo Interior Group on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" aria-label="Inganzo Interior Group on Pinterest"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 4.2 2.6 7.8 6.3 9.3-.1-.8-.2-2 0-2.9l1.2-4.9s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.8 1.5 1.8 1.8 0 3.2-1.9 3.2-4.7 0-2.4-1.7-4.1-4.2-4.1-2.9 0-4.6 2.2-4.6 4.4 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.2c0 .2-.1.2-.3.1-1.2-.6-2-2.4-2-3.9 0-3.2 2.3-6.1 6.7-6.1 3.5 0 6.2 2.5 6.2 5.8 0 3.5-2.2 6.3-5.2 6.3-1 0-2-.5-2.3-1.1l-.6 2.4c-.2.9-.8 1.9-1.2 2.6.9.3 1.9.4 2.9.4 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
+            <a href="#" aria-label="Inganzo Interior Group on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V24h-4V8zm7.5 0h3.8v2.2h.05c.53-1 1.83-2.2 3.77-2.2 4.03 0 4.78 2.65 4.78 6.1V24h-4v-8.7c0-2.07-.04-4.73-2.88-4.73-2.89 0-3.33 2.26-3.33 4.59V24H8V8z"/></svg></a>
+          </div>
+        </div>
+        <nav class="footer-col" aria-label="Footer navigation">
+          <h3 class="footer-col__title">Studio</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Journal</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Services navigation">
+          <h3 class="footer-col__title">Services</h3>
+          <ul class="footer-links">
+            <li><a href="services.html">Residential Design</a></li>
+            <li><a href="services.html">Commercial Interiors</a></li>
+            <li><a href="services.html">Lighting Design</a></li>
+            <li><a href="services.html">Decoration &amp; Styling</a></li>
+            <li><a href="services.html">Turnkey Delivery</a></li>
+          </ul>
+        </nav>
+        <div class="footer-col">
+          <h3 class="footer-col__title">Visit the Studio</h3>
+          <ul class="footer-contact">
+            <li>Kicukiro<br>Kigali, Rwanda</li>
+            <li><a href="tel:+250788668595">+250 788 668 595</a></li>
+            <li><a href="mailto:kanydedieu@gmail.com">kanydedieu@gmail.com</a></li>
+            <li>Mon – Fri · 9:00 – 18:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; <span data-year>2026</span> Inganzo Interior Group. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <!-- ===================== EmailJS SDK ===================== -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <!-- ===================== Contact Form Logic ===================== -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      /* ============================================================
+         ⚠️ REPLACE THESE 4 VALUES WITH YOUR EMAILJS CREDENTIALS
+         Get them from https://dashboard.emailjs.com/admin
+         ============================================================ */
+      const EMAILJS_PUBLIC_KEY        = "fCEBu-bFrILzz-Bms";          // Account → General → Public Key
+      const EMAILJS_SERVICE_ID        = "service_25ffgcp";          // Email Services → your service
+      const EMAILJS_TEMPLATE_NOTIFY   = "template_yabst0s";     // Template that emails YOU
+      const EMAILJS_TEMPLATE_AUTOREPLY = "template_jmky8nd"; // Template that emails the USER
+      /* ============================================================ */
+
+      // Init EmailJS once
+      if (typeof emailjs !== "undefined") {
+        emailjs.init(EMAILJS_PUBLIC_KEY);
+      } else {
+        console.error("EmailJS SDK failed to load.");
+      }
+
+      const form = document.getElementById("contact-form");
+      if (!form) return;
+
+      const submitBtn = form.querySelector("button[type='submit']");
+      const okBox     = form.querySelector(".form-ok");
+      const errBox    = form.querySelector(".form-err");
+      const originalBtnHTML = submitBtn.innerHTML;
+
+      function showMessage(el, text) {
+        if (!el) return;
+        el.textContent = text;
+        el.style.display = "block";
+      }
+      function hideMessages() {
+        [okBox, errBox].forEach(el => {
+          if (el) { el.style.display = "none"; el.textContent = ""; }
+        });
+      }
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        hideMessages();
+
+        // --- Client-side validation ---
+        const name    = form.querySelector("[name='name']").value.trim();
+        const email   = form.querySelector("[name='email']").value.trim();
+        const message = form.querySelector("[name='message']").value.trim();
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!name || !email || !message) {
+          showMessage(errBox, "Please fill in your name, email and message before sending.");
+          return;
+        }
+        if (!emailPattern.test(email)) {
+          showMessage(errBox, "Please enter a valid email address.");
+          return;
+        }
+
+        // --- Lock the button ---
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending…";
+
+        // --- Send Email #1 (to you), then Email #2 (auto-reply to user) ---
+        emailjs.sendForm(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_NOTIFY, form)
+          .then(function () {
+            return emailjs.sendForm(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_AUTOREPLY, form);
+          })
+          .then(function () {
+            showMessage(
+              okBox,
+              "Thank you — your message has been sent. A confirmation has been emailed to you, and we'll be in touch within two working days."
+            );
+            form.reset();
+            okBox.scrollIntoView({ behavior: "smooth", block: "center" });
+          })
+          .catch(function (error) {
+            console.error("EmailJS error:", error);
+            const detail = (error && (error.text || error.message)) ? " (" + (error.text || error.message) + ")" : "";
+            showMessage(
+              errBox,
+              "Sorry, sending failed" + detail + ". Please try again, or email us directly at kanydedieu@gmail.com."
+            );
+          })
+          .finally(function () {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalBtnHTML;
+          });
+      });
+    });
+  </script>
+</body>
+</html>
